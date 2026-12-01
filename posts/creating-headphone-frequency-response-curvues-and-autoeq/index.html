@@ -1,0 +1,104 @@
+<!DOCTYPE html><html data-astro-transition-scope="astro-oxgvrq72-1" lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="勤能补拙，熟能生巧"><meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)"><title>手搓耳机频响曲线和适配 AutoEq — azwhikaru&#39;s Lab</title><link rel="icon" type="image/svg+xml" href="/favicon.svg"><style>@font-face{font-family:"Oracle Sans-dc952bf394a7e3aa";src:url("/_astro/fonts/85e1dcf92ee6be2f.woff2") format("woff2");font-display:swap;font-weight:400;font-style:normal;}:root{--font-plp-sans:"Oracle Sans-dc952bf394a7e3aa";}</style><style>@font-face{font-family:"Glow Sans-2f2a6728ef4ed033";src:url("/_astro/fonts/b996f97994854a36.woff2") format("woff2");font-display:swap;font-weight:400;font-style:normal;}:root{--font-plp-cjk:"Glow Sans-2f2a6728ef4ed033";}</style><style>@font-face{font-family:"Maple Mono NL-6c5f88c653e690eb";src:url("/_astro/fonts/929c0371318116cf.woff2") format("woff2");font-display:swap;font-weight:400;font-style:normal;}:root{--font-plp-mono:"Maple Mono NL-6c5f88c653e690eb";}</style><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.CnDxeVtR.js"></script><link rel="stylesheet" href="/_astro/_..dERl5sKE.css"><link rel="stylesheet" href="/_astro/Frame.BRBxMCHn.css"><style>[data-astro-transition-scope="astro-oxgvrq72-1"] { view-transition-name: astro-oxgvrq72-1; }@layer astro { ::view-transition-old(astro-oxgvrq72-1) { animation: none; opacity: 0; mix-blend-mode: normal; }::view-transition-new(astro-oxgvrq72-1) { animation: none; mix-blend-mode: normal; }::view-transition-group(astro-oxgvrq72-1) { animation: none } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-oxgvrq72-1"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-oxgvrq72-1"] { animation: none; mix-blend-mode: normal; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-oxgvrq72-1"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-oxgvrq72-1"] { animation: none; mix-blend-mode: normal; }</style><style>[data-astro-transition-scope="astro-f66kzfmq-2"] { view-transition-name: plp-view; }@layer astro { ::view-transition-old(plp-view) { 
+	animation-duration: 160ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(plp-view) { 
+	animation-duration: 160ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(plp-view) { 
+	animation-duration: 160ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(plp-view) { 
+	animation-duration: 160ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-f66kzfmq-2"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-f66kzfmq-2"] { 
+	animation-duration: 160ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-f66kzfmq-2"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-f66kzfmq-2"] { 
+	animation-duration: 160ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-f66kzfmq-2"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-f66kzfmq-2"] { 
+	animation-duration: 160ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-f66kzfmq-2"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-f66kzfmq-2"] { 
+	animation-duration: 160ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style></head><body id="top"><a class="skip-link" href="#main">跳到正文</a><div class="plp-progress" aria-hidden="true"><div class="plp-progress-bar" data-plp-progress></div></div><div class="plp-canvas"><header class="plp-header"><a class="plp-brand" href="/">azwhikaru&#39;s Lab</a><nav class="plp-nav" aria-label="站点导航"><a href="/">首页</a><a href="/about/">关于</a><a href="/search/">搜索</a></nav></header><main class="plp-main" id="main" tabindex="-1"><div data-astro-transition-scope="astro-f66kzfmq-2" class="plp-view"><div class="plp-reading"><header class="plp-article-head"><h1 class="plp-article-title">手搓耳机频响曲线和适配 AutoEq</h1><div class="plp-article-meta"><time datetime="2025-03-25">2025.03.25</time><span class="plp-meta-slash" aria-hidden="true">/</span><a href="/category/%E9%BB%98%E8%AE%A4%E5%88%86%E7%B1%BB/">默认分类</a></div></header><article class="plp-prose" data-plp-prose data-plp-tools="true"><p>AutoEq 项目提供了很多耳机的频响曲线文件，但如果你的耳机不在此列，也可以通过频响曲线的图片手搓频响曲线和适配 AutoEq</p>
+<p>频响曲线，就是下面图片这样的了。耳机的官网和商品详情页通常会有</p>
+<p>以刚到手的 <a href="https://www.dunu-topsound.com/titans2">达音科 TITAN S2</a> 为例。下面的频响曲线图片里标了完整的刻度，所以操作起来会比较容易</p>
+<p><img src="https://static.wixstatic.com/media/258514_a885ad41b1784eb3bedb98b6d386ddda~mv2.jpg/v1/fill/w_1484,h_796,al_c,q_85,enc_avif,quality_auto/FR_JPG.jpg" alt="img"></p>
+<p>先要将图片上的数据转换成数字，可以使用 <a href="https://apps.automeris.io/wpd4/">WebPlotDigitizer</a> 这个工具。最新的版本是 V5，强制登录才可以使用，就用老版本 V4 了</p>
+<p>先点击右侧的 <strong>Load Image</strong> 载入频响曲线的图片</p>
+<p><img alt="QQ_1742911452880" loading="lazy" decoding="async" sizes="(min-width: 323px) 323px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="323" height="204" src="/_astro/011e538e7f38257ceddd9fa88b07aa099cbdaa4f4866ead7183828d8911ce87b.webp" srcset="/_astro/011e538e7f38257ceddd9fa88b07aa099cbdaa4f4866ead7183828d8911ce87b.webp 323w"></p>
+<p>类型保持默认的 <strong>2D (X-Y) Plot</strong> 即可</p>
+<p><img alt="QQ_1742911484794" loading="lazy" decoding="async" sizes="(min-width: 520px) 520px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="520" height="383" src="/_astro/f9929b29a908888b6cde9b0044b0beb10717b22880b7ed7840815dccd57d9b0b.webp" srcset="/_astro/f9929b29a908888b6cde9b0044b0beb10717b22880b7ed7840815dccd57d9b0b.webp 520w"></p>
+<p>下面需要在图片上标出 4 个点</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center">名称</th>
+<th style="text-align: center">作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center">X1</td>
+<td style="text-align: center">标记 X 轴有效值起点</td>
+</tr>
+<tr>
+<td style="text-align: center">X2</td>
+<td style="text-align: center">标记 X 轴有效值终点</td>
+</tr>
+<tr>
+<td style="text-align: center">Y1</td>
+<td style="text-align: center">标记 Y 轴有效值起点</td>
+</tr>
+<tr>
+<td style="text-align: center">Y2</td>
+<td style="text-align: center">标记 Y 轴有效值终点</td>
+</tr>
+</tbody>
+</table>
+<p>频响曲线的 X 轴基本上都是 20 - 20kHz，这是人耳能听到的的频响范围</p>
+<p>因此，X1 放在 X 轴起点，X2 放在 X 轴终点。X1 和 X2 应尽量在同一水平线上</p>
+<p><img alt="QQ_1742911695867" loading="lazy" decoding="async" sizes="(min-width: 2017px) 2017px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="2017" height="1086" src="/_astro/6ad3b6d7c836305180681e937ce420cc857f2c5b3715b5fcdf455efdb12f22bf.webp" srcset="/_astro/47da2b9b99571e265ccd3a7d34bb17164053194f108207377235ae53ebafd41b.webp 640w, /_astro/8a68679ac9e7011a7a2c691fa444c1670ff7e7d9e8d9c8ea19bfeec59c0203f8.webp 750w, /_astro/d495b9896276354bba3afcc197f2ba3bcf6e0e2b16c93b4a2acaedfda4d7028d.webp 828w, /_astro/35ba442f1047351c0cdc47f069e6ddda311c8e7119f06f817aa960e610162b38.webp 1080w, /_astro/808c41e3399167a477c24bbdc3d85b6776a61f4356cb6aa6ab3ab054e5537ec0.webp 1280w, /_astro/ac5c0f9effbdcca7d6ee2a3dbe5a26dbca43bf59d8769c7fadd50e3bbdf17691.webp 1668w, /_astro/6ad3b6d7c836305180681e937ce420cc857f2c5b3715b5fcdf455efdb12f22bf.webp 2017w"></p>
+<p>Y 轴同理。Y1 放在 Y 轴有效值起点，Y2 放在放在 Y 轴的最大值就可以了。Y1 和 Y2 应尽量在同一垂直线上</p>
+<p><img alt="QQ_1742911839519" loading="lazy" decoding="async" sizes="(min-width: 2015px) 2015px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="2015" height="1084" src="/_astro/49b4d092b914d788a5cdfaef521c98db4c8250826af3e1fba6b7b559d8dd7acf.webp" srcset="/_astro/c18b9de98b9d5d8d635592486d14f5bf328cd0eb6ac8bfc6795da82cca21057f.webp 640w, /_astro/d45fc86b0fc366b3e6624f9b948288701e6e79ba794f8709c7da92e8db0014ef.webp 750w, /_astro/6b20439091a13fd64fc218ee40e6a44757ae8f7fed6935ebff05c20fb77025b6.webp 828w, /_astro/1101608c02cc89e3fd184caac1c6e3bb3f84b6d8172644d7a0bd8887069ba0da.webp 1080w, /_astro/a10ef61345a1e0131fe854bd397c6e31dfc59ebf23bb86897761c54b452b1be6.webp 1280w, /_astro/81580964a63bfb255da06d352db8ba1cb24fa4ff44e8f725164bad658d02b29e.webp 1668w, /_astro/49b4d092b914d788a5cdfaef521c98db4c8250826af3e1fba6b7b559d8dd7acf.webp 2015w"></p>
+<p>标记完 4 个点后，点击右侧的 <strong>Complete!</strong></p>
+<p><img alt="QQ_1742911880888" loading="lazy" decoding="async" sizes="(min-width: 313px) 313px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="313" height="178" src="/_astro/eb6d34f1d2e89dcbd1fca033dbe8b3a4bc0295fc33d7757144953b3253c0a73a.webp" srcset="/_astro/eb6d34f1d2e89dcbd1fca033dbe8b3a4bc0295fc33d7757144953b3253c0a73a.webp 313w"></p>
+<p>在弹出对话框中输入 X1、X2、Y1、Y2 在图中对应的刻度。因为 X 轴的刻度分布是不均匀的，所以勾选 <strong>Log Scale</strong></p>
+<p><img alt="QQ_1742912032011" loading="lazy" decoding="async" sizes="(min-width: 762px) 762px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="762" height="518" src="/_astro/cbfd325454b65ef830e1619039ffac75ef1b238968aa100e23158da97819fc6f.webp" srcset="/_astro/2f5ccfa32daa43badbcff21ef4a757ad659f543255fdcb37fe31bf60d787638e.webp 640w, /_astro/002e6c4c1b657a2d90f70391a35094d0e93da40506093b568b3449e400f22a99.webp 750w, /_astro/cbfd325454b65ef830e1619039ffac75ef1b238968aa100e23158da97819fc6f.webp 762w"></p>
+<p>接下来，在右侧点击 Color 旁边的色块，选中曲线的颜色</p>
+<p><img alt="QQ_1742912228624" loading="lazy" decoding="async" sizes="(min-width: 316px) 316px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="316" height="302" src="/_astro/7c2adfbb5840738f528ff9ad0785fc2b5027dff253cc11b908b6db50dca94ce6.webp" srcset="/_astro/7c2adfbb5840738f528ff9ad0785fc2b5027dff253cc11b908b6db50dca94ce6.webp 316w"></p>
+<p><img alt="QQ_1742912284256" loading="lazy" decoding="async" sizes="(min-width: 319px) 319px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="319" height="320" src="/_astro/e13c73eefdd78184da8dd574fbaa383784cbb60e095d56fc81621ad21b58849a.webp" srcset="/_astro/e13c73eefdd78184da8dd574fbaa383784cbb60e095d56fc81621ad21b58849a.webp 319w"></p>
+<p>点击右侧的 <strong>Run</strong></p>
+<p><img alt="QQ_1742912296903" loading="lazy" decoding="async" sizes="(min-width: 316px) 316px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="316" height="299" src="/_astro/3b4ef0ce6465cb898078d6a7b58c4c532c17de36001fad9cd241e8cca8ac38a2.webp" srcset="/_astro/3b4ef0ce6465cb898078d6a7b58c4c532c17de36001fad9cd241e8cca8ac38a2.webp 316w"></p>
+<p>程序会自动标注曲线上的点。如果点 <strong>数量太多、太少，或看起来不均匀</strong>，则可以在左侧菜单运行 <strong>Clear Data</strong> 后调整参数，再次标注。或者通过右侧工具栏手动微调每一个点</p>
+<p>看起来自动标注的结果还不错</p>
+<p><img alt="QQ_1742912326838" loading="lazy" decoding="async" sizes="(min-width: 2015px) 2015px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="2015" height="1085" src="/_astro/f5f5726e0b6511624c26dfd71599ee3d73afb704338e9da1c9bf77eeadcc293c.webp" srcset="/_astro/b19f652bf9c052bc75f768e2c37cb7f9add6322f1c738f1738b1c59c1bf473ba.webp 640w, /_astro/35853c397d69028264a5500f5d57a73dd334f83a82d11dcd59a4f374c680ceb9.webp 750w, /_astro/004758c7a5fef8205b0d4fff048dc3ef7d2189f83c5c5ebb36d4de5f1d8bc1a7.webp 828w, /_astro/b427c724ee93c65190074fd961d6df58545597686cb70e889686ae43278988b9.webp 1080w, /_astro/29f1eb49c640da7d22f3d1c6c9d31dead0da07b3520e06c0f273649eda8a77e0.webp 1280w, /_astro/33f9462e0373789e73e3ed60b0d69fb7eca191768efad54af10e538423369902.webp 1668w, /_astro/f5f5726e0b6511624c26dfd71599ee3d73afb704338e9da1c9bf77eeadcc293c.webp 2015w"></p>
+<p>点击左侧菜单的 <strong>View Data</strong>。在弹出的对话框中设置 <strong>按照 X 轴升序排序</strong> 且 <strong>保留小数点后 2 位</strong></p>
+<p><img alt="QQ_1742912531231" loading="lazy" decoding="async" sizes="(min-width: 1009px) 1009px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="1009" height="613" src="/_astro/ee814467312ca6671ec895ff41570247cc1277f102ec4fd681d9b805935bad8d.webp" srcset="/_astro/e33d2ab612559ffae7562aa0beef50637f753105ddb4308c49eb23021a327283.webp 640w, /_astro/062b3354d0285fcb638886d6ff33238194a8bc31e9aba56b275e1e0dbb52806a.webp 750w, /_astro/bdf99db7a72a8022e6cb0cbddd8d3006390de35c3892c5b8114f2389554d8b58.webp 828w, /_astro/ee814467312ca6671ec895ff41570247cc1277f102ec4fd681d9b805935bad8d.webp 1009w"></p>
+<p>点击 <strong>Download .CSV</strong> 导出曲线文件</p>
+<p>进入 <a href="https://autoeq.app/">AutoEq 网站</a>。选择搜索框右侧的 <strong>Open CSV file</strong>，选择刚才保存的曲线文件</p>
+<p><img alt="QQ_1742912629610" loading="lazy" decoding="async" sizes="(min-width: 656px) 656px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="656" height="124" src="/_astro/88ee072647b4de84ca4396b6c582ae57a8bce50ae29445dd0a58bb7488898e34.webp" srcset="/_astro/b425279a3bdc5b3feb71f340565350a47b0df0227485a7061a53d6a9854c7865.webp 640w, /_astro/88ee072647b4de84ca4396b6c582ae57a8bce50ae29445dd0a58bb7488898e34.webp 656w"></p>
+<p>在左侧菜单选择目标曲线，AutoEq 就会自动调整均衡器来匹配目标曲线</p>
+<p><img alt="QQ_1742912681993" loading="lazy" decoding="async" sizes="(min-width: 568px) 568px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="568" height="682" src="/_astro/ff0b3062a2bc5bfd8ef382bd9dc8442944c1f7783b12eac490517fd9ac941ff4.webp" srcset="/_astro/ff0b3062a2bc5bfd8ef382bd9dc8442944c1f7783b12eac490517fd9ac941ff4.webp 568w"></p>
+<p>例如 Harman IE 2019。可以在中间的图表看到调节前后的差别</p>
+<p><img alt="QQ_1742912726811" loading="lazy" decoding="async" sizes="(min-width: 1699px) 1699px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="1699" height="755" src="/_astro/ceaf4305c8c6a6f2838fd48e04ce2a784c5e020ba013727d0960a414338d4dd7.webp" srcset="/_astro/4087e2a2cb50208b84ff79c307b2a04d936023501c76645807bbd1f15444dc32.webp 640w, /_astro/c9586a5f5d2d8076071ea36b4cd3a7d70ff5253381a4401d82a732061c42df00.webp 750w, /_astro/ae798d29a12794605463cbba0869c794fd9fff1618dc221722dc4d5295757cf5.webp 828w, /_astro/50c712363f9c021ed3c6e3568751bdad5f5ef0035709506b37e822519a138d0b.webp 1080w, /_astro/487824ec0b3778aa2b62db968962174efae22626ae83fc302221d10c6348d727.webp 1280w, /_astro/3789a0b4d9c2cd1cec648f2ffb327c7fea74d20a0988dede7e81a41b515ce85d.webp 1668w, /_astro/ceaf4305c8c6a6f2838fd48e04ce2a784c5e020ba013727d0960a414338d4dd7.webp 1699w"></p>
+<p>在右侧选择使用的均衡器 App，就可以直接导出预设了</p>
+<p><img alt="QQ_1742912760984" loading="lazy" decoding="async" sizes="(min-width: 561px) 561px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="561" height="627" src="/_astro/5e73d927c18b1cf1331f18c79b408deabbc8e60ee0cd7098d145bdebb3b3053d.webp" srcset="/_astro/5e73d927c18b1cf1331f18c79b408deabbc8e60ee0cd7098d145bdebb3b3053d.webp 561w"></p>
+<p>是否变好听就见仁见智了。不过如果操作是正确的，应该起码不会变难听</p>
+<script type="module" src="/_astro/ReadingTools.astro_astro_type_script_index_0_lang.DNKb--Mh.js"></script></article><nav class="plp-article-end" aria-label="文章底部导航"><a href="/">← 返回列表</a><a href="#top">↑ 顶部</a></nav></div></div></main><footer class="plp-footer"><small>© 2026 azwhikaru&#39;s Lab</small></footer></div></body></html><script type="module">var e;function t(){let e=window.location.hash.slice(1),t=/^toc-(\d+)$/.exec(e);if(!t||document.getElementById(e))return;let n=document.querySelectorAll(`[data-plp-prose] :is(h2,h3,h4,h5,h6)[id]`)[Number(t[1])];n&&(history.replaceState(history.state,``,`#${encodeURIComponent(n.id)}`),n.scrollIntoView())}function n(){e?.abort(),e=new AbortController;let{signal:n}=e;t();let r=document.querySelector(`[data-plp-progress]`);if(!r)return;let i=0,a=()=>{i=0;let e=document.documentElement.scrollHeight-window.innerHeight,t=e>0?Math.min(1,Math.max(0,window.scrollY/e)):0;r.style.transform=`scaleX(${t.toFixed(4)})`,r.classList.toggle(`is-visible`,window.scrollY>24)},o=()=>{i||=requestAnimationFrame(a)};a(),window.addEventListener(`scroll`,o,{signal:n,passive:!0}),window.addEventListener(`resize`,o,{signal:n,passive:!0})}document.addEventListener(`astro:page-load`,n),document.addEventListener(`astro:before-swap`,()=>e?.abort()),window.addEventListener(`hashchange`,t);</script>
